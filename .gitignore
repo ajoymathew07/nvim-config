@@ -1,0 +1,23 @@
+tt.*
+.tests
+doc/tags
+debug
+.repro
+foo.*
+*.log
+data
+# Neovim runtime files
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# Cache / state (DO NOT COMMIT)
+.cache/
+.undo/
+shada/
+session/
+spell/
+
+# OS / editor junk
+.DS_Store
